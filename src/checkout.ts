@@ -10,7 +10,7 @@ export async function openCheckout(priceId: string, returnUrl: string): Promise<
     },
     body: new URLSearchParams({
       mode: "payment",
-      ui_mode: "embedded",
+      ui_mode: "embedded_page",
       "line_items[0][price]": priceId,
       "line_items[0][quantity]": "1",
       return_url: `${returnUrl}?session_id={CHECKOUT_SESSION_ID}`,
